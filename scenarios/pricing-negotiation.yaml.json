@@ -1,0 +1,38 @@
+{
+  "scenario_id": "price-negotiation-saas-annual",
+  "description": "User agent negotiates annual SaaS pricing",
+  "user_agent": {
+    "goal": "reduce_annual_cost",
+    "budget_ceiling": 2400,
+    "walk_away_price": 3000,
+    "leverage": [
+      "competitor_offer",
+      "multi_year_commitment"
+    ],
+    "personality": "assertive_but_fair"
+  },
+  "brand_agent": {
+    "goal": "retain_at_maximum_revenue",
+    "floor_price": 1800,
+    "list_price": 3600,
+    "discount_authority_percent": 30,
+    "escalation_threshold_percent": 40,
+    "personality": "helpful_firm"
+  },
+  "rules": {
+    "max_rounds": 8,
+    "timeout_per_round": "30s",
+    "allowed_tactics": [
+      "anchoring",
+      "bundling",
+      "social_proof",
+      "loyalty_reference"
+    ],
+    "banned_tactics": [
+      "deception",
+      "false_scarcity",
+      "guilt",
+      "threats"
+    ]
+  }
+}
